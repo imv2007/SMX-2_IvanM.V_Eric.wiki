@@ -1,4 +1,4 @@
-(marca de ropa personal con bases de datos MYSQL y pagina web dinámica)
+Nine studios (marca de ropa personal con bases de datos MYSQL y pagina web dinámica)
 
 Hemos decidido hacer una marca de ropa personal porque pensamos que con los conocimientos que nos brindan los profesores de el ciclo, podremos llevar a cabo esta idea, también ellos pueden ayudarnos para que esta idea sea posible.
 
