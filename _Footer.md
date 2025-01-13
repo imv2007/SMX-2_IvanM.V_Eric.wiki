@@ -8,7 +8,7 @@ El publico objetivo al que nos dirigimos, es a gente joven entre 14 años a 35 a
 
 los módulos de referencia del ciclo que necesitaremos para este proyecto son:
 
-Sistemas operativos en red (Maquinas virtuales)
+Sistemas operativos en red (Maquinas virtuales linux...)
 
 Servicios de red (DNS y DHCP)
 
