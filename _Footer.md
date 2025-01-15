@@ -21,3 +21,5 @@ Conocimientos extra (MYSQL, PHP y JavaScript).
 Los recursos algunos de ellos los incluiremos en el trello o en la parte final de la memoria de proyecto porque de momento no hemos investigado ni aprendido nada de los contenidos que daremos en el futuro relacionados con el proyecto (salvo truenas ni DNS ni DHCP)
 
 https://www.php.net/manual/es/intro-whatis.php
+
+Hoy 15/01/2025 hemos hecho un power point en el que  tanto el esquema de red y el esquema de desarrollo para nuestro proyecto(marca de ropa) lo presentaremos y explicaremos para la proxima semana para los profosores y tengan la idea de lo que queremos hacer 
