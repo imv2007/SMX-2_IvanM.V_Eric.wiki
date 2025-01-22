@@ -28,5 +28,6 @@ des de el 13/01/25 hasta 21/01/25
 Hemos estado haciendo las ideas de nuestro proyecto y las hemos plasmado en una presentación introductoria, también hemos hecho nuestro esquema de red y de proyecto en general, esto nos ha servido para organizarnos para saber por donde tirar en el proyecto, después hemos pensado en usar pi hole como servidor dns y dhcp, pero eso se vera en el futuro a ver como sale.
 
 22/01/25
+Hoy lo que hemos estado haciendo ha sido editar el dhcp 
 
 
