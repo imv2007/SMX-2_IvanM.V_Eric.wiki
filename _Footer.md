@@ -15,9 +15,9 @@ Servicios de red (DNS y DHCP)
 
 Seguridad informática (Truenas) 
 
-Aplicaciones web (HTML y CSS) 
+Aplicaciones web (HTML y CSS, JavaScript, PHP, MYSQL) 
 
-Conocimientos extra (MYSQL, PHP y JavaScript). 
+Conocimientos extra (Pi hole). 
 
 Los recursos algunos de ellos los incluiremos en el trello o en la parte final de la memoria de proyecto porque de momento no hemos investigado ni aprendido nada de los contenidos que daremos en el futuro relacionados con el proyecto (salvo truenas ni DNS ni DHCP)
 
