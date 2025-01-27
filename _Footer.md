@@ -31,4 +31,6 @@ Hemos estado haciendo las ideas de nuestro proyecto y las hemos plasmado en una 
 
 Lo que hemos hecho ha sido organizar nuestras tareas, especificar nuestros objetivos y funcionalidades
 
+27/01/25
+
 
