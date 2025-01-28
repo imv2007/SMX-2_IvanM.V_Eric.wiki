@@ -33,6 +33,6 @@ Lo que hemos hecho ha sido organizar nuestras tareas, especificar nuestros objet
 
 28/01/25
 
-hoy hemos acabado la organización del proyecto y hemos hecho el diagrama de Gantt de el time-lapse del proyecto y que tenemos que hacer, después hemos empezado a documentar en GitHub toda la organización del proyecto de síntesis y sus distintos apartados.
+hoy hemos acabado la organización del proyecto y hemos hecho el diagrama de Gantt de el time-lapse del proyecto y que tenemos que hacer, después hemos empezado a documentar en GitHub toda la organización del proyecto de síntesis y sus distintos apartados, y por ultimo, hoy hemos corregido algunos errores de escritura que tenia la organización del proyecto.
 
 
